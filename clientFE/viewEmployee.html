@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <!-- link CSS -->
+      <link rel="stylesheet" href="styles.css" />
+      <!-- link favcon -->
+       <link rel="icon" href="./icons8-database.gif" type="image/x-icon">
+       <!-- link for hamburger icon -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+      <!-- link axios -->
+      <script src="https://unpkg.com/axios/dist/axios.min.js"></script>
+      <!-- link javaScript -->
+      <script defer src="ViewEmployee.js"></script>
+    <title>Update Employee</title>
+</head>
+<body>
+    <header>
+        <!-- Top Navigation Menu -->
+<div class="topnav">
+<a href="#home" class="active" id="menuName">Home</a>
+<!-- Navigation links (hidden by default) -->
+<div id="myLinks">
+  <a href="index.html">Home</a>
+  <a href="about.html">About</a>
+  <a href="contact.html">Contact Admin</a>
+</div>
+<!-- "Hamburger menu" / "Bar icon" to toggle the navigation links -->
+<a class="icon" onclick="myFunction()">
+  <i class="fa fa-bars"></i>
+</a>
+</div>
+</header>
+    <h1>View Employee Information</h1>
+    <div id="employeeInserts"></div>
+    <!-- viewEmployee.html -->
+    <div>
+      <div class="row2">
+        <p>First Name:</p>
+        <p class="record-item" id="firstName"></p>
+      </div>
+      <div class="row2">
+        <p>Last Name:</p>
+        <p class="record-item" id="lastName"></p>
+      </div>
+      <div class="row2">
+        <p>Telephone:</p>
+        <p class="record-item" id="tel"></p>
+      </div>
+      <div class="row2">
+        <p>Email:</p>
+        <p class="record-item" id="email"></p>
+      </div>
+      <div class="row2">
+        <p>Address:</p>
+        <p class="record-item" id="address"></p>
+      </div>
+      <div class="row2">
+        <p>Position:</p>
+        <p class="record-item" id="position"></p>
+      </div>
+      <div class="row2">
+        <p>Location Preference:</p>
+        <p class="record-item" id="locationPreference"></p>
+      </div>
+      <div class="row2">
+        <p>Availability:</p>
+        <p class="record-item" id="availability"></p>
+      </div>
+      <div class="row2">
+        <p>Hourly Pay Rate:</p>
+        <p class="record-item" id="hourlyPayRate"></p>
+      </div>
+    </div>
+    
+    <button id="viewEmployeebtn">Home</button>
+</body>
+</html>
